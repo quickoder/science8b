@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Food Chains — By Emily Katz</title>
+    <!-- Load Tailwind CSS for responsive typography and clean document layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts: Lora for classic textbook headings and Inter for crisp body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6f8;
+            color: #1e293b;
+        }
+        h1, h2, h3, .serif-font {
+            font-family: 'Lora', serif;
+        }
+        /* Subtle textbook paper shadow */
+        .document-sheet {
+            box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+        }
+    </style>
+</head>
+<body class="py-6 px-3 sm:py-10 sm:px-6 lg:px-8 antialiased">
+
+    <!-- Top Subject Header -->
+    <div class="max-w-4xl mx-auto mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 text-xs font-medium text-slate-500 uppercase tracking-wider">
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-600"></span>
+            <span>Ecology &amp; Life Sciences • Study Guide</span>
+        </div>
+    </div>
+
+    <!-- Main Textbook Document Container -->
+    <main class="max-w-4xl mx-auto bg-white rounded-2xl document-sheet border border-slate-200/80 overflow-hidden">
+        
+        <!-- Academic Chapter Header -->
+        <header class="bg-slate-900 text-white px-6 py-8 sm:px-12 sm:py-11 border-b-4 border-emerald-500">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-emerald-400 text-xs font-semibold uppercase tracking-widest mb-3">
+                <span>Chapter 4 • Ecosystems &amp; Energy Transfer</span>
+                <span>Biology Reference Series</span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white mb-4">
+                Understanding Food Chains
+            </h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed mb-6">
+                An essential visual guide to trophic levels, predator-prey relationships, and how solar energy moves through living organisms in an ecosystem.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-4 border-t border-slate-700/80 text-sm text-slate-300">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-full bg-emerald-600/30 border border-emerald-400/50 flex items-center justify-center text-emerald-300 font-bold text-xs">
+                        EK
+                    </div>
+                    <div>
+                        <span class="text-slate-400">Written by</span>
+                        <strong class="text-white font-semibold ml-1">Emily Katz</strong>
+                    </div>
+                </div>
+                <span class="hidden sm:inline text-slate-600">•</span>
+                <span class="text-slate-400">Reading Level: Middle &amp; High School Science</span>
+            </div>
+        </header>
+
+        <!-- Document Content Body -->
+        <article class="px-6 py-8 sm:px-12 sm:py-10 space-y-10">
+
+            <!-- Section 1: Introduction & Learning Objectives -->
+            <section class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+                <div class="md:col-span-2 space-y-4">
+                    <h2 class="text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2">
+                        1. What Is a Food Chain?
+                    </h2>
+                    <p class="text-slate-700 leading-relaxed">
+                        Every living thing on Earth needs energy to survive, grow, and reproduce. A <strong>food chain</strong> is a linear sequence that shows how energy and nutrients pass from one organism to another when one organism eats another in an ecosystem.
+                    </p>
+                    <p class="text-slate-700 leading-relaxed">
+                        Unlike a complex food web—which maps all the overlapping feeding paths in a habitat—a food chain isolates a single, clear pathway from the top predators down to the primary energy producers.
+                    </p>
+                </div>
+
+                <!-- Key Takeaways Callout Box -->
+                <aside class="bg-emerald-50/80 border border-emerald-200 rounded-xl p-5">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-emerald-900 mb-3 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-emerald-600" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
+                        </svg>
+                        Key Study Rules
+                    </h3>
+                    <ul class="space-y-2.5 text-sm text-emerald-950">
+                        <li class="flex items-start gap-2">
+                            <span class="text-emerald-600 font-bold">•</span>
+                            <span><strong>Energy starts with the Sun</strong> and is captured by green plants (producers).</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-emerald-600 font-bold">•</span>
+                            <span><strong>Arrows always point from Prey &rarr; Predator</strong> to show the direction energy travels.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-emerald-600 font-bold">•</span>
+                            <span>Only about <strong>10% of energy</strong> transfers up to the next trophic level.</span>
+                        </li>
+                    </ul>
+                </aside>
+            </section>
+
+            <!-- Section 2: Featured Diagram (Predators on Left, Prey/Producers on Right) -->
+            <section class="space-y-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-2">
+                    <h2 class="text-2xl font-bold text-slate-900">
+                        2. Predator-to-Prey Hierarchy Diagram
+                    </h2>
+            <!-- Section 2: Featured Diagram -->
+            <section class="space-y-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 pb-2">
+                    <h2 class="text-2xl font-bold text-slate-900">
+                        2. Grassland Food Chain Diagram
+                    </h2>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Figure 4.1 • Grassland Ecosystem</span>
+                </div>
+
+                <p class="text-slate-700 leading-relaxed">
+                    In the diagram below, each organism occupies a distinct trophic level within a grassland habitat. Notice how the <strong>arrows point from the organism being eaten toward the predator that consumes it</strong>, tracking the flow of energy from primary producers through higher-level consumers.
+                </p>
+
+                <!-- Diagram Card -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-inner">
+                    <!-- Top Legend Banner inside Diagram -->
+                    <div class="flex items-center justify-center mb-4 pb-3 border-b border-slate-200/80 text-xs sm:text-sm">
+                        <span class="font-medium text-slate-600 text-center">
+                            Arrows indicate <strong>Energy Flow</strong> (Prey &rarr; Predator)
+                        </span>
+                    </div>
+
+                    <!-- Responsive SVG Diagram Container -->
+                    <div class="w-full overflow-x-auto">
+                        <svg viewBox="0 0 960 310" class="w-full h-auto min-w-[680px] select-none" role="img" aria-label="Grassland food chain diagram showing Hawk, Snake, Frog, Grasshopper, and Grass with energy flow arrows pointing from prey to predator.">
+                            <defs>
+                                <!-- Arrowhead marker pointing from prey to predator -->
+                                <marker id="energy-arrow-left" viewBox="0 0 12 12" refX="2" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+                                    <path d="M 10 1 L 1 6 L 10 11 z" fill="#d97706" />
+                                </marker>
+                                <!-- Soft card drop shadow -->
+                                <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="120%">
+                                    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.07" />
+                                </filter>
+                            </defs>
+
+                            <!-- Subtle Background Trophic Gradient Bar -->
+                            <rect x="16" y="12" width="928" height="286" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+
+                            <!-- ========================================== -->
+                            <!-- 1. HAWK (APEX PREDATOR - FAR LEFT)         -->
+                            <!-- ========================================== -->
+                            <g transform="translate(32, 34)" filter="url(#card-shadow)">
+                                <rect x="0" y="0" width="146" height="210" rx="14" fill="#fff1f2" stroke="#fda4af" stroke-width="2" />
+                                <rect x="12" y="12" width="122" height="24" rx="6" fill="#be123c" />
+                                <text x="73" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">APEX PREDATOR</text>
+                                
+                                <!-- Hawk Vector Illustration -->
+                                <g transform="translate(33, 46)">
+                                    <circle cx="40" cy="40" r="36" fill="#ffe4e6" />
+                                    <!-- Wings & Body -->
+                                    <path d="M12 42 C22 22, 58 22, 68 42 C56 38, 48 44, 40 58 C32 44, 24 38, 12 42 Z" fill="#78350f" />
+                                    <path d="M26 36 C32 20, 48 20, 54 36 L40 62 Z" fill="#92400e" />
+                                    <!-- White Head & Hooked Beak -->
+                                    <circle cx="40" cy="24" r="10" fill="#ffffff" stroke="#78350f" stroke-width="1.5" />
+                                    <path d="M37 25 L43 25 L40 32 Z" fill="#f59e0b" />
+                                    <circle cx="36" cy="22" r="1.5" fill="#1e293b" />
+                                    <circle cx="44" cy="22" r="1.5" fill="#1e293b" />
+                                </g>
+
+                                <text x="73" y="146" text-anchor="middle" fill="#881337" font-size="17" font-weight="700">Hawk</text>
+                                <text x="73" y="165" text-anchor="middle" fill="#9f1239" font-size="11.5" font-weight="600">Quaternary Consumer</text>
+                                <text x="73" y="185" text-anchor="middle" fill="#64748b" font-size="10.5">Hunts snakes &amp;</text>
+                                <text x="73" y="198" text-anchor="middle" fill="#64748b" font-size="10.5">small vertebrates</text>
+                            </g>
+
+                            <!-- Arrow 1: Snake -> Hawk (Points Left) -->
+                            <g>
+                                <line x1="218" y1="138" x2="184" y2="138" stroke="#d97706" stroke-width="3.5" marker-end="url(#energy-arrow-left)" />
+                                <text x="200" y="124" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">ENERGY</text>
+                            </g>
+
+                            <!-- ========================================== -->
+                            <!-- 2. SNAKE (TERTIARY CONSUMER)               -->
+                            <!-- ========================================== -->
+                            <g transform="translate(220, 34)" filter="url(#card-shadow)">
+                                <rect x="0" y="0" width="146" height="210" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2" />
+                                <rect x="12" y="12" width="122" height="24" rx="6" fill="#c2410c" />
+                                <text x="73" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">PREDATOR / PREY</text>
+
+                                <!-- Snake Vector Illustration -->
+                                <g transform="translate(33, 46)">
+                                    <circle cx="40" cy="40" r="36" fill="#ffedd5" />
+                                    <path d="M22 56 C18 44, 56 48, 54 36 C52 24, 26 30, 30 20 C32 15, 44 16, 48 20" fill="none" stroke="#15803d" stroke-width="8" stroke-linecap="round" />
+                                    <path d="M22 56 C18 44, 56 48, 54 36 C52 24, 26 30, 30 20 C32 15, 44 16, 48 20" fill="none" stroke="#86efac" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round" />
+                                    <!-- Forked Tongue -->
+                                    <path d="M48 20 L56 18 M54 19 L57 22" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round" />
+                                    <circle cx="45" cy="18" r="1.5" fill="#0f172a" />
+                                </g>
+
+                                <text x="73" y="146" text-anchor="middle" fill="#7c2d12" font-size="17" font-weight="700">Snake</text>
+                                <text x="73" y="165" text-anchor="middle" fill="#9a3412" font-size="11.5" font-weight="600">Tertiary Consumer</text>
+                                <text x="73" y="185" text-anchor="middle" fill="#64748b" font-size="10.5">Eats frogs; eaten</text>
+                                <text x="73" y="198" text-anchor="middle" fill="#64748b" font-size="10.5">by hawks</text>
+                            </g>
+
+                            <!-- Arrow 2: Frog -> Snake (Points Left) -->
+                            <g>
+                                <line x1="406" y1="138" x2="372" y2="138" stroke="#d97706" stroke-width="3.5" marker-end="url(#energy-arrow-left)" />
+                                <text x="388" y="124" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">ENERGY</text>
+                            </g>
+
+                            <!-- ========================================== -->
+                            <!-- 3. FROG (SECONDARY CONSUMER)               -->
+                            <!-- ========================================== -->
+                            <g transform="translate(408, 34)" filter="url(#card-shadow)">
+                                <rect x="0" y="0" width="146" height="210" rx="14" fill="#fefce8" stroke="#fde047" stroke-width="2" />
+                                <rect x="12" y="12" width="122" height="24" rx="6" fill="#a16207" />
+                                <text x="73" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">PREDATOR / PREY</text>
+
+                                <!-- Frog Vector Illustration -->
+                                <g transform="translate(33, 46)">
+                                    <circle cx="40" cy="40" r="36" fill="#fef9c3" />
+                                    <!-- Body -->
+                                    <ellipse cx="40" cy="44" rx="20" ry="15" fill="#16a34a" />
+                                    <ellipse cx="40" cy="47" rx="13" ry="9" fill="#bbf7d0" />
+                                    <!-- Eyes -->
+                                    <circle cx="31" cy="29" r="6" fill="#16a34a" />
+                                    <circle cx="49" cy="29" r="6" fill="#16a34a" />
+                                    <circle cx="31" cy="29" r="3" fill="#ffffff" />
+                                    <circle cx="49" cy="29" r="3" fill="#ffffff" />
+                                    <circle cx="31" cy="29" r="1.5" fill="#0f172a" />
+                                    <circle cx="49" cy="29" r="1.5" fill="#0f172a" />
+                                    <!-- Smile -->
+                                    <path d="M32 41 Q40 46 48 41" fill="none" stroke="#14532d" stroke-width="1.8" stroke-linecap="round" />
+                                </g>
+
+                                <text x="73" y="146" text-anchor="middle" fill="#713f12" font-size="17" font-weight="700">Frog</text>
+                                <text x="73" y="165" text-anchor="middle" fill="#854d0e" font-size="11.5" font-weight="600">Secondary Consumer</text>
+                                <text x="73" y="185" text-anchor="middle" fill="#64748b" font-size="10.5">Eats insects; eaten</text>
+                                <text x="73" y="198" text-anchor="middle" fill="#64748b" font-size="10.5">by snakes</text>
+                            </g>
+
+                            <!-- Arrow 3: Grasshopper -> Frog (Points Left) -->
+                            <g>
+                                <line x1="594" y1="138" x2="560" y2="138" stroke="#d97706" stroke-width="3.5" marker-end="url(#energy-arrow-left)" />
+                                <text x="576" y="124" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">ENERGY</text>
+                            </g>
+
+                            <!-- ========================================== -->
+                            <!-- 4. GRASSHOPPER (PRIMARY CONSUMER / PREY)   -->
+                            <!-- ========================================== -->
+                            <g transform="translate(596, 34)" filter="url(#card-shadow)">
+                                <rect x="0" y="0" width="146" height="210" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2" />
+                                <rect x="12" y="12" width="122" height="24" rx="6" fill="#15803d" />
+                                <text x="73" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">HERBIVORE / PREY</text>
+
+                                <!-- Grasshopper Vector Illustration -->
+                                <g transform="translate(33, 46)">
+                                    <circle cx="40" cy="40" r="36" fill="#dcfce7" />
+                                    <!-- Body -->
+                                    <ellipse cx="42" cy="42" rx="18" ry="7" transform="rotate(-12 42 42)" fill="#65a30d" />
+                                    <circle cx="24" cy="44" r="6" fill="#4d7c0f" />
+                                    <!-- Antennae -->
+                                    <path d="M21 39 Q14 30 10 31 M23 38 Q18 27 14 27" fill="none" stroke="#365314" stroke-width="1.5" stroke-linecap="round" />
+                                    <!-- Jumping Leg -->
+                                    <path d="M42 42 L54 26 L62 52" fill="none" stroke="#3f6212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                    <circle cx="23" cy="43" r="1.5" fill="#ffffff" />
+                                </g>
+
+                                <text x="73" y="146" text-anchor="middle" fill="#14532d" font-size="17" font-weight="700">Grasshopper</text>
+                                <text x="73" y="165" text-anchor="middle" fill="#166534" font-size="11.5" font-weight="600">Primary Consumer</text>
+                                <text x="73" y="185" text-anchor="middle" fill="#64748b" font-size="10.5">Eats plants; eaten</text>
+                                <text x="73" y="198" text-anchor="middle" fill="#64748b" font-size="10.5">by frogs</text>
+                            </g>
+
+                            <!-- Arrow 4: Grass -> Grasshopper (Points Left) -->
+                            <g>
+                                <line x1="782" y1="138" x2="748" y2="138" stroke="#d97706" stroke-width="3.5" marker-end="url(#energy-arrow-left)" />
+                                <text x="764" y="124" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">ENERGY</text>
+                            </g>
+
+                            <!-- ========================================== -->
+                            <!-- 5. GRASS (PRIMARY PRODUCER - FAR RIGHT)    -->
+                            <!-- ========================================== -->
+                            <g transform="translate(784, 34)" filter="url(#card-shadow)">
+                                <rect x="0" y="0" width="144" height="210" rx="14" fill="#ecfdf5" stroke="#34d399" stroke-width="2" />
+                                <rect x="12" y="12" width="120" height="24" rx="6" fill="#047857" />
+                                <text x="72" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="0.5">PRODUCER</text>
+
+                                <!-- Grass & Sun Vector Illustration -->
+                                <g transform="translate(32, 46)">
+                                    <circle cx="40" cy="40" r="36" fill="#d1fae5" />
+                                    <!-- Sun -->
+                                    <circle cx="56" cy="22" r="8" fill="#fbbf24" />
+                                    <!-- Grass Blades -->
+                                    <path d="M22 62 Q20 38 14 28 Q26 38 28 62 Z" fill="#059669" />
+                                    <path d="M32 62 Q34 32 40 20 Q42 36 40 62 Z" fill="#10b981" />
+                                    <path d="M44 62 Q52 36 62 28 Q54 42 50 62 Z" fill="#047857" />
+                                    <rect x="18" y="60" width="44" height="5" rx="2.5" fill="#065f46" />
+                                </g>
+
+                                <text x="72" y="146" text-anchor="middle" fill="#064e3b" font-size="17" font-weight="700">Grass</text>
+                                <text x="72" y="165" text-anchor="middle" fill="#065f46" font-size="11.5" font-weight="600">Primary Producer</text>
+                                <text x="72" y="185" text-anchor="middle" fill="#64748b" font-size="10.5">Captures sunlight</text>
+                                <text x="72" y="198" text-anchor="middle" fill="#64748b" font-size="10.5">via photosynthesis</text>
+                            </g>
+
+                            <!-- Bottom Caption Bar inside SVG -->
+                            <text x="480" y="276" text-anchor="middle" fill="#475569" font-size="12" font-weight="600">
+                                Figure 4.1: Energy transfer across trophic levels in a grassland ecosystem
+                            </text>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Trophic Roles Breakdown -->
+            <section class="space-y-5">
+                <h2 class="text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2">
+                    3. Roles in a Food Chain
+                </h2>
+                <p class="text-slate-700 leading-relaxed">
+                    Biologists group organisms into <strong>trophic levels</strong> (feeding positions) based on how they obtain their energy:
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Role Card 1 -->
+                    <div class="p-5 rounded-xl border border-slate-200 bg-white hover:border-emerald-300 transition">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-3 h-3 rounded-full bg-emerald-600"></span>
+                            <h3 class="text-lg font-bold text-slate-900">Producers (Autotrophs)</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Organisms like grass, trees, and algae that make their own food using sunlight, water, and carbon dioxide through <strong>photosynthesis</strong>. They form the energy foundation of every food chain.
+                        </p>
+                    </div>
+
+                    <!-- Role Card 2 -->
+                    <div class="p-5 rounded-xl border border-slate-200 bg-white hover:border-green-300 transition">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-3 h-3 rounded-full bg-green-600"></span>
+                            <h3 class="text-lg font-bold text-slate-900">Primary Consumers (Herbivores)</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Plant-eating animals such as grasshoppers, rabbits, and deer. Because they eat producers directly, they are the first animals to receive stored solar energy—and serve as vital prey for carnivores.
+                        </p>
+                    </div>
+
+                    <!-- Role Card 3 -->
+                    <div class="p-5 rounded-xl border border-slate-200 bg-white hover:border-amber-300 transition">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                            <h3 class="text-lg font-bold text-slate-900">Secondary &amp; Tertiary Consumers</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Carnivores and omnivores (like frogs and snakes) that hunt primary or secondary consumers. Many animals in the middle of a food chain act as both <strong>predators</strong> to smaller species and <strong>prey</strong> to larger ones.
+                        </p>
+                    </div>
+
+                    <!-- Role Card 4 -->
+                    <div class="p-5 rounded-xl border border-slate-200 bg-white hover:border-rose-300 transition">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-3 h-3 rounded-full bg-rose-600"></span>
+                            <h3 class="text-lg font-bold text-slate-900">Apex Predators</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Top-level hunters such as hawks, wolves, and sharks that have no natural predators in their ecosystem. They help keep prey populations balanced and healthy.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Interactive Self-Check Quiz -->
+            <section class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Quick Review</span>
+                        <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5">Check Your Understanding</h2>
+                    </div>
+                    <span id="quiz-score-badge" class="text-xs font-semibold bg-slate-800 text-slate-300 px-3 py-1.5 rounded-full border border-slate-700">
+                        2 Questions
+                    </span>
+                </div>
+
+                <div class="space-y-6 text-sm">
+                    <!-- Question 1 -->
+                    <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-4 sm:p-5">
+                        <p class="font-semibold text-base text-slate-100 mb-3">
+                            1. In Figure 4.1 above, why do the arrows point from the Grasshopper toward the Frog?
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="q1-options">
+                            <button onclick="checkAnswer(1, false, this)" class="text-left p-3 rounded-lg bg-slate-900/70 hover:bg-slate-700 border border-slate-700 transition cursor-pointer">
+                                A) Because the grasshopper eats the frog
+                            </button>
+                            <button onclick="checkAnswer(1, true, this)" class="text-left p-3 rounded-lg bg-slate-900/70 hover:bg-slate-700 border border-slate-700 transition cursor-pointer">
+                                B) Because energy transfers from the prey (grasshopper) into the predator (frog)
+                            </button>
+                        </div>
+                        <p id="q1-feedback" class="mt-3 text-xs font-medium hidden"></p>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-4 sm:p-5">
+                        <p class="font-semibold text-base text-slate-100 mb-3">
+                            2. Which organism in the diagram is both a predator and prey?
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="q2-options">
+                            <button onclick="checkAnswer(2, false, this)" class="text-left p-3 rounded-lg bg-slate-900/70 hover:bg-slate-700 border border-slate-700 transition cursor-pointer">
+                                A) Grass (Producer)
+                            </button>
+                            <button onclick="checkAnswer(2, true, this)" class="text-left p-3 rounded-lg bg-slate-900/70 hover:bg-slate-700 border border-slate-700 transition cursor-pointer">
+                                B) Snake (Tertiary Consumer)
+                            </button>
+                            <button onclick="checkAnswer(2, false, this)" class="text-left p-3 rounded-lg bg-slate-900/70 hover:bg-slate-700 border border-slate-700 transition cursor-pointer">
+                                C) Hawk (Apex Predator)
+                            </button>
+                        </div>
+                        <p id="q2-feedback" class="mt-3 text-xs font-medium hidden"></p>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+
+        <!-- Document Footer -->
+        <footer class="bg-slate-50 border-t border-slate-200 px-6 py-5 sm:px-12 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
+            <div>
+                <strong class="text-slate-700">Understanding Food Chains</strong> • Authored by Emily Katz
+            </div>
+            <div>
+                Ecology &amp; Life Sciences • Study Reference
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        /**
+         * Handles interactive self-check quiz answers and provides instant explanations.
+         */
+        function checkAnswer(questionNumber, isCorrect, buttonElement) {
+            const container = document.getElementById(`q${questionNumber}-options`);
+            const feedback = document.getElementById(`q${questionNumber}-feedback`);
+            const buttons = container.querySelectorAll('button');
+
+            // Reset button styles for this question
+            buttons.forEach(btn => {
+                btn.classList.remove('border-emerald-500', 'bg-emerald-950/60', 'text-emerald-200', 'border-rose-500', 'bg-rose-950/60', 'text-rose-200');
+                btn.classList.add('border-slate-700', 'bg-slate-900/70');
+            });
+
+            feedback.classList.remove('hidden', 'text-emerald-400', 'text-rose-400');
+
+            if (isCorrect) {
+                buttonElement.classList.remove('border-slate-700', 'bg-slate-900/70');
+                buttonElement.classList.add('border-emerald-500', 'bg-emerald-950/60', 'text-emerald-200');
+                feedback.classList.add('text-emerald-400');
+                feedback.textContent = questionNumber === 1
+                    ? "Correct! Arrows in any food chain always point from the organism being eaten toward the predator that gains its energy."
+                    : "Correct! The snake is a predator that eats frogs, and it is also prey for the hawk.";
+            } else {
+                buttonElement.classList.remove('border-slate-700', 'bg-slate-900/70');
+                buttonElement.classList.add('border-rose-500', 'bg-rose-950/60', 'text-rose-200');
+                feedback.classList.add('text-rose-400');
+                feedback.textContent = questionNumber === 1
+                    ? "Not quite—remember that arrows show the flow of energy from prey to predator, not who eats whom."
+                    : "Not quite—check the middle trophic levels. Grass is a producer, and the hawk is an apex predator with no predators above it.";
+            }
+        }
+    </script>
+</body>
+</html>
